@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Lucie</title>
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #171722;
+      --text: #eaeaf0;
+      --muted: #a5a5c3;
+      --accent: #b38cff;
+      --accent-2: #6ee7b7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: radial-gradient(1200px 600px at 10% -10%, #1b1b2f, transparent), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    header {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      background: rgba(179,140,255,.15);
+      border: 1px solid rgba(179,140,255,.35);
+      padding: 8px 12px;
+      border-radius: 999px;
+      width: fit-content;
+      color: var(--muted);
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      margin: 0;
+    }
+    .subtitle { color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(179,140,255,.15);
+      border: 1px solid rgba(179,140,255,.35);
+      font-size: 13px;
+      margin: 4px 4px 0 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">skip the small talk</span>
+      <h1>Hi, I'm <span style="color:#b38cff">Lucie</span></h1>
+      <p class="subtitle">
+        This page exists so we can jump straight to real conversations.
